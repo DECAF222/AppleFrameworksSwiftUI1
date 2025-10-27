@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		68C5350E2EAA78F400138F53 /* Apple-Frameworks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Apple-Frameworks.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		68D802C42EAB654100D27615 /* Apple-Frameworks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Apple-Frameworks.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +33,8 @@
 			isa = PBXGroup;
 			children = (
 				68C535102EAA78F400138F53 /* Apple-Frameworks */,
-				68C5350F2EAA78F400138F53 /* Products */,
+				68D802C42EAB654100D27615 /* Apple-Frameworks.app */,
 			);
-			sourceTree = "<group>";
-		};
-		68C5350F2EAA78F400138F53 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				68C5350E2EAA78F400138F53 /* Apple-Frameworks.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -67,7 +59,7 @@
 			packageProductDependencies = (
 			);
 			productName = "Apple-Frameworks";
-			productReference = 68C5350E2EAA78F400138F53 /* Apple-Frameworks.app */;
+			productReference = 68D802C42EAB654100D27615 /* Apple-Frameworks.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +87,7 @@
 			mainGroup = 68C535052EAA78F400138F53;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 68C5350F2EAA78F400138F53 /* Products */;
+			productRefGroup = 68C535052EAA78F400138F53;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
